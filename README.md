@@ -6,6 +6,7 @@
 To design and develop a Railway Management System that allows users to search trains, check train schedules, book tickets, cancel tickets, and manage passenger details efficiently.
 
 ## SRS (Procedure):
+```
 1.Study the requirements of the Railway Management System.
 2.Design the system and database.
 3.Create a login page for users.
@@ -13,6 +14,7 @@ To design and develop a Railway Management System that allows users to search tr
 5.Provide ticket booking and cancellation options.
 6.Store passenger and ticket details in the database.
 7.Test the system and verify its working.
+```
 ## DIAGRAMS:
 ## USECASE DIAGRAM:
 <img width="927" height="558" alt="Screenshot 2026-12-05 203708" src="https://github.com/user-attachments/assets/9d619b9c-ee20-41bd-9123-ff23546a5504" />
